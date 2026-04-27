@@ -3,8 +3,7 @@
 A Machine Learning-powered web application that classifies SMS/Email messages as **Spam** or **Not Spam** using Natural Language Processing (NLP) techniques.
 
 ## Live Demo
-
-*(Add link after deployment)*
+https://spam-detection-system-m2ea2vhqisceh9edfhacef.streamlit.app/
 
 ## Features
 
