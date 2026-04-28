@@ -35,12 +35,8 @@ sms-spam-detector/
 
 ## Installation & Setup
 
-### 1️.Clone the repository
-
-```bash
-git clone https://github.com/your-username/sms-spam-detector.git
-cd sms-spam-detector
-```
+### 1️. Open Project Folder
+Open the folder in terminal or VS Code
 
 ### 2️.Create virtual environment (recommended)
 
